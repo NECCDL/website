@@ -29,7 +29,7 @@ social_links:
   linkedin: "https://www.linkedin.com/company/neccdl"
   mastodon: "https://infosec.exchange/@neccdl"
   pinterest: ""
-  rss: "https://github.com/NECCDL/website/commits/main/"
+  rss: "https://github.com/NECCDL/website/commits/main.atom"
   slack: ""
   stackoverflow: ""
   threads: ""
